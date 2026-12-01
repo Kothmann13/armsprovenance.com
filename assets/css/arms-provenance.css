@@ -105,7 +105,13 @@ body.ap{
 .tier h3 + .tier-note{margin:.15rem 0 .25rem}
 .fine{font-size:.9rem;color:var(--cream-m);max-width:52rem}
 .store-row{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:1.6rem}
-.play-badge{height:58px;width:auto}
+.store-row-inline{margin-top:0;margin-bottom:.4rem}
+.play-badge{height:58px;width:auto;display:block}
+.play-badge-link{display:inline-block;line-height:0}
+.play-badge-link:focus{outline:2px solid var(--brass);outline-offset:4px}
+.ap-status + .store-row{margin-top:.35rem}
+.store-row + .ap-status{margin-top:.7rem}
+.play-legal{margin-top:.75rem;font-size:.8rem;max-width:42rem}
 /* coming soon list */
 .soon-list{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.6rem}
 .soon-list li{border:1px dashed var(--brass-m);border-radius:999px;padding:.35rem .9rem;color:var(--cream-m);font-size:.92rem}
